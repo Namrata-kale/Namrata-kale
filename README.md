@@ -1,27 +1,31 @@
-# Namrata-kale
-Data Analytics | SAP MM | WMS | Excel | SQL | Power BI
-Hi, I'm Nama Kale 👋
+👋 Hi, I'm Nama Kale!
 
-Aspiring Data Analyst | SAP MM | WMS
+📊 Aspiring Data Analyst | SAP MM | WMS | Warehouse Operations
 
-Welcome to my GitHub profile!
+I'm a professional with 3 years of experience in warehouse operations, along with knowledge of SAP MM and Warehouse Management Systems (WMS).
 
-I'm passionate about technology, data analysis, and business process improvement. I am continuously developing my technical skills and building practical projects.
+I'm developing my expertise in Data Analysis, using Excel, SQL and Power BI to explore data, identify trends, create dashboards and generate meaningful business insights.
 
-💻 Skills & Tools
+I enjoy combining my warehouse operations knowledge with analytical skills to understand business performance and improve decision-making.
 
-- Microsoft Excel
-- SQL
-- Power BI
-- SAP MM
-- Warehouse Management System (WMS)
-- Data Cleaning
-- Data Analysis
+💼 Professional Experience
 
-📊 My Projects
+- 3 years of warehouse operations experience
+- Knowledge of SAP MM processes
+- Understanding of WMS and inventory management
+- Experience in inward, outward and dispatch operations
 
-- Excel Supply Chain Analysis Dashboard
-- Financial Fraud Detection & Transaction Risk Analytics (Coming Soon)
+🛠️ Data Analytics Skills
+
+- Microsoft Excel – Data Cleaning, Pivot Tables and Dashboards
+- SQL – Data Querying and Analysis
+- Power BI – Data Visualization and Reporting
+- KPI Analysis and Business Reporting
+
+📁 Featured Projects
+
+- Excel Shipping & Delivery Performance Dashboard
+- Financial Fraud Detection & Transaction Risk Analytics – Coming Soon
 
 🌱 Currently Learning
 
@@ -31,6 +35,6 @@ I'm passionate about technology, data analysis, and business process improvement
 
 🎯 Career Goal
 
-To develop my skills in Data Analytics and SAP MM and apply them to real-world business challenges.
+To combine my warehouse operations experience, SAP MM knowledge and Data Analytics skills to solve real-world business problems through data-driven insights.
 
-Thanks for visiting my profile!
+Thanks for visiting my profile! ⭐
