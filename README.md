@@ -45,3 +45,8 @@ Thanks for visiting my profile! ⭐
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![SAP](https://img.shields.io/badge/SAP_MM-0FA6A6?style=for-the-badge&logo=sap&logoColor=white)
 ![WMS](https://img.shields.io/badge/WMS-555555?style=for-the-badge)
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
