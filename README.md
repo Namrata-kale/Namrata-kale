@@ -38,3 +38,10 @@ I enjoy combining my warehouse operations knowledge with analytical skills to un
 To combine my warehouse operations experience, SAP MM knowledge and Data Analytics skills to solve real-world business problems through data-driven insights.
 
 Thanks for visiting my profile! ⭐
+### 🛠️ My Tech Stack
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![SAP](https://img.shields.io/badge/SAP_MM-0FA6A6?style=for-the-badge&logo=sap&logoColor=white)
+![WMS](https://img.shields.io/badge/WMS-555555?style=for-the-badge)
