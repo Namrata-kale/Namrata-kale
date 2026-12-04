@@ -45,13 +45,3 @@ Thanks for visiting my profile! ⭐
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![SAP](https://img.shields.io/badge/SAP_MM-0FA6A6?style=for-the-badge&logo=sap&logoColor=white)
 ![WMS](https://img.shields.io/badge/WMS-555555?style=for-the-badge)
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Namrata-kale&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Namrata-kale&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Namrata-kale&theme=tokyonight&hide_border=true" width="70%" />
-</p>
